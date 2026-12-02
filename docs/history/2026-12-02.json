@@ -1,0 +1,144 @@
+{
+  "updated_at": "2026-12-02 12:55:07 (CST)",
+  "total_scanned": 4,
+  "results": [
+    {
+      "ticker": "3023.TW",
+      "name": "信邦",
+      "close": 275.5,
+      "volume": 620,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 266.62,
+        "pullback_ratio": 11.56,
+        "stop_loss": 258.56
+      },
+      "reversal": null,
+      "chart_history": [
+        263.0,
+        260.0,
+        257.0,
+        268.0,
+        274.5,
+        270.5,
+        265.0,
+        277.5,
+        278.0,
+        266.0,
+        262.5,
+        267.5,
+        270.5,
+        274.5,
+        275.5
+      ]
+    },
+    {
+      "ticker": "6443.TW",
+      "name": "元晶",
+      "close": 28.85,
+      "volume": 51654,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 25.67,
+        "recent_trough": 21.6,
+        "stop_loss": 21.17
+      },
+      "chart_history": [
+        28.0,
+        26.55,
+        25.7,
+        25.25,
+        27.75,
+        25.0,
+        22.5,
+        22.5,
+        24.75,
+        22.3,
+        24.2,
+        25.7,
+        27.45,
+        26.25,
+        28.85
+      ]
+    },
+    {
+      "ticker": "5457.TWO",
+      "name": "宣德",
+      "close": 32.7,
+      "volume": 11563,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 23.98,
+        "recent_trough": 19.3,
+        "stop_loss": 18.91
+      },
+      "chart_history": [
+        21.3,
+        20.6,
+        20.1,
+        20.55,
+        22.6,
+        21.6,
+        23.75,
+        26.1,
+        28.7,
+        25.85,
+        28.4,
+        30.1,
+        31.65,
+        29.75,
+        32.7
+      ]
+    },
+    {
+      "ticker": "5490.TWO",
+      "name": "同亨",
+      "close": 28.8,
+      "volume": 3550,
+      "strategies": [
+        "VCP_BREAKOUT",
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": {
+        "pivot_point": 28.3,
+        "breakout_ratio": 1.77,
+        "volume_surge_ratio": 2.88,
+        "stop_loss": 27.17
+      },
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 25.51,
+        "recent_trough": 23.45,
+        "stop_loss": 22.98
+      },
+      "chart_history": [
+        27.05,
+        27.3,
+        26.35,
+        26.25,
+        26.75,
+        25.15,
+        23.5,
+        24.15,
+        26.0,
+        24.95,
+        25.5,
+        25.6,
+        26.3,
+        27.9,
+        28.8
+      ]
+    }
+  ]
+}
