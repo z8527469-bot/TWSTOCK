@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-02 12:55:07 (CST)",
+  "updated_at": "2026-12-02 20:47:18 (CST)",
   "total_scanned": 4,
   "results": [
     {
       "ticker": "3023.TW",
       "name": "信邦",
-      "close": 275.5,
-      "volume": 620,
+      "close": 278.5,
+      "volume": 1083,
       "strategies": [
         "PULLBACK_BUY"
       ],
       "vcp": null,
       "pullback": {
-        "support_ma20": 266.62,
-        "pullback_ratio": 11.56,
+        "support_ma20": 266.77,
+        "pullback_ratio": 10.59,
         "stop_loss": 258.56
       },
       "reversal": null,
@@ -32,14 +32,14 @@
         267.5,
         270.5,
         274.5,
-        275.5
+        278.5
       ]
     },
     {
       "ticker": "6443.TW",
       "name": "元晶",
       "close": 28.85,
-      "volume": 51654,
+      "volume": 53201,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -72,7 +72,7 @@
       "ticker": "5457.TWO",
       "name": "宣德",
       "close": 32.7,
-      "volume": 11563,
+      "volume": 14415,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -104,16 +104,16 @@
     {
       "ticker": "5490.TWO",
       "name": "同亨",
-      "close": 28.8,
-      "volume": 3550,
+      "close": 28.6,
+      "volume": 3847,
       "strategies": [
         "VCP_BREAKOUT",
         "BOTTOM_REVERSAL"
       ],
       "vcp": {
         "pivot_point": 28.3,
-        "breakout_ratio": 1.77,
-        "volume_surge_ratio": 2.88,
+        "breakout_ratio": 1.06,
+        "volume_surge_ratio": 3.09,
         "stop_loss": 27.17
       },
       "pullback": null,
@@ -137,7 +137,7 @@
         25.6,
         26.3,
         27.9,
-        28.8
+        28.6
       ]
     }
   ]
