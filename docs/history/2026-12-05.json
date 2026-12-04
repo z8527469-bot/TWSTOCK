@@ -1,0 +1,600 @@
+{
+  "updated_at": "2026-12-05 00:21:46 (CST)",
+  "total_scanned": 18,
+  "results": [
+    {
+      "ticker": "2413.TW",
+      "name": "環科",
+      "close": 60.4,
+      "volume": 17641,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 51.36,
+        "recent_trough": 40.45,
+        "stop_loss": 39.64
+      },
+      "chart_history": [
+        47.85,
+        46.85,
+        48.5,
+        53.3,
+        48.0,
+        43.2,
+        42.55,
+        46.8,
+        44.65,
+        49.1,
+        54.0,
+        59.4,
+        59.6,
+        58.6,
+        60.4
+      ]
+    },
+    {
+      "ticker": "2480.TW",
+      "name": "敦陽科",
+      "close": 194.0,
+      "volume": 937,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 173.8,
+        "recent_trough": 165.0,
+        "stop_loss": 161.7
+      },
+      "chart_history": [
+        193.5,
+        188.0,
+        184.5,
+        182.0,
+        179.0,
+        167.0,
+        168.5,
+        181.0,
+        176.5,
+        175.5,
+        175.0,
+        178.0,
+        192.5,
+        185.0,
+        194.0
+      ]
+    },
+    {
+      "ticker": "2645.TW",
+      "name": "長榮航太",
+      "close": 164.0,
+      "volume": 280,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 158.4,
+        "pullback_ratio": 4.65,
+        "stop_loss": 155.63
+      },
+      "reversal": null,
+      "chart_history": [
+        167.0,
+        160.5,
+        161.0,
+        162.5,
+        153.5,
+        142.5,
+        151.5,
+        161.0,
+        148.5,
+        159.0,
+        159.5,
+        161.0,
+        163.0,
+        159.5,
+        164.0
+      ]
+    },
+    {
+      "ticker": "3060.TW",
+      "name": "銘異",
+      "close": 25.0,
+      "volume": 490,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 23.67,
+        "pullback_ratio": 11.03,
+        "stop_loss": 21.37
+      },
+      "reversal": null,
+      "chart_history": [
+        27.4,
+        25.0,
+        24.5,
+        24.15,
+        22.25,
+        20.15,
+        21.05,
+        23.15,
+        21.1,
+        21.95,
+        22.0,
+        23.65,
+        24.85,
+        24.3,
+        25.0
+      ]
+    },
+    {
+      "ticker": "3209.TW",
+      "name": "全科",
+      "close": 44.65,
+      "volume": 508,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 44.37,
+        "pullback_ratio": 12.79,
+        "stop_loss": 41.03
+      },
+      "reversal": null,
+      "chart_history": [
+        48.35,
+        46.65,
+        45.85,
+        46.8,
+        44.35,
+        41.65,
+        42.0,
+        44.6,
+        41.0,
+        42.3,
+        41.65,
+        43.4,
+        44.7,
+        44.2,
+        44.65
+      ]
+    },
+    {
+      "ticker": "4916.TW",
+      "name": "事欣科",
+      "close": 112.5,
+      "volume": 28370,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 100.06,
+        "recent_trough": 81.0,
+        "stop_loss": 79.38
+      },
+      "chart_history": [
+        112.5,
+        104.5,
+        101.0,
+        111.0,
+        99.9,
+        90.0,
+        82.8,
+        90.9,
+        82.7,
+        90.9,
+        99.9,
+        109.5,
+        116.5,
+        109.0,
+        112.5
+      ]
+    },
+    {
+      "ticker": "4961.TW",
+      "name": "天鈺",
+      "close": 177.0,
+      "volume": 321,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 173.85,
+        "pullback_ratio": 14.9,
+        "stop_loss": 167.94
+      },
+      "reversal": null,
+      "chart_history": [
+        185.5,
+        175.0,
+        177.5,
+        180.0,
+        171.5,
+        163.0,
+        172.0,
+        166.0,
+        163.0,
+        172.0,
+        173.0,
+        175.0,
+        176.0,
+        176.0,
+        177.0
+      ]
+    },
+    {
+      "ticker": "5469.TW",
+      "name": "瀚宇博",
+      "close": 72.9,
+      "volume": 1228,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 70.96,
+        "pullback_ratio": 16.21,
+        "stop_loss": 68.36
+      },
+      "reversal": null,
+      "chart_history": [
+        78.0,
+        71.7,
+        68.5,
+        71.6,
+        66.8,
+        63.0,
+        68.9,
+        71.2,
+        69.8,
+        72.8,
+        69.5,
+        70.7,
+        72.9,
+        70.9,
+        72.9
+      ]
+    },
+    {
+      "ticker": "6446.TW",
+      "name": "藥華藥",
+      "close": 1290.0,
+      "volume": 1609,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 1240.5,
+        "pullback_ratio": 8.51,
+        "stop_loss": 1132.75
+      },
+      "reversal": null,
+      "chart_history": [
+        1380.0,
+        1295.0,
+        1280.0,
+        1245.0,
+        1205.0,
+        1100.0,
+        1120.0,
+        1150.0,
+        1075.0,
+        1175.0,
+        1160.0,
+        1220.0,
+        1260.0,
+        1235.0,
+        1290.0
+      ]
+    },
+    {
+      "ticker": "6743.TW",
+      "name": "安普新",
+      "close": 32.1,
+      "volume": 251,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 31.67,
+        "pullback_ratio": 14.97,
+        "stop_loss": 28.86
+      },
+      "reversal": null,
+      "chart_history": [
+        32.55,
+        34.9,
+        35.55,
+        35.15,
+        34.35,
+        30.95,
+        31.15,
+        34.25,
+        31.8,
+        32.15,
+        30.95,
+        30.1,
+        31.5,
+        31.8,
+        32.1
+      ]
+    },
+    {
+      "ticker": "6919.TW",
+      "name": "康霈*",
+      "close": 69.0,
+      "volume": 3993,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 66.93,
+        "pullback_ratio": 10.85,
+        "stop_loss": 57.33
+      },
+      "reversal": null,
+      "chart_history": [
+        70.1,
+        68.2,
+        74.8,
+        72.0,
+        71.6,
+        64.5,
+        62.8,
+        66.1,
+        60.8,
+        59.3,
+        60.5,
+        63.5,
+        66.4,
+        64.6,
+        69.0
+      ]
+    },
+    {
+      "ticker": "7799.TW",
+      "name": "禾榮科",
+      "close": 453.5,
+      "volume": 755,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 434.15,
+        "pullback_ratio": 9.84,
+        "stop_loss": 406.31
+      },
+      "reversal": null,
+      "chart_history": [
+        478.0,
+        463.0,
+        485.0,
+        476.0,
+        434.0,
+        408.0,
+        400.0,
+        438.5,
+        421.0,
+        432.0,
+        416.0,
+        429.0,
+        428.0,
+        417.5,
+        453.5
+      ]
+    },
+    {
+      "ticker": "3491.TWO",
+      "name": "昇達科",
+      "close": 1795.0,
+      "volume": 3989,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 1429.25,
+        "recent_trough": 1105.0,
+        "stop_loss": 1082.9
+      },
+      "chart_history": [
+        1430.0,
+        1405.0,
+        1445.0,
+        1510.0,
+        1360.0,
+        1225.0,
+        1260.0,
+        1385.0,
+        1255.0,
+        1380.0,
+        1480.0,
+        1625.0,
+        1720.0,
+        1635.0,
+        1795.0
+      ]
+    },
+    {
+      "ticker": "5202.TWO",
+      "name": "力新",
+      "close": 18.3,
+      "volume": 9274,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 18.04,
+        "pullback_ratio": 17.75,
+        "stop_loss": 15.27
+      },
+      "reversal": null,
+      "chart_history": [
+        20.35,
+        20.4,
+        18.55,
+        18.0,
+        16.5,
+        15.65,
+        15.2,
+        16.7,
+        17.6,
+        16.8,
+        15.55,
+        17.1,
+        18.45,
+        17.45,
+        18.3
+      ]
+    },
+    {
+      "ticker": "6148.TWO",
+      "name": "驊宏資",
+      "close": 52.4,
+      "volume": 8175,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 50.65,
+        "pullback_ratio": 21.08,
+        "stop_loss": 42.21
+      },
+      "reversal": null,
+      "chart_history": [
+        58.1,
+        63.9,
+        57.6,
+        51.9,
+        49.25,
+        52.5,
+        49.0,
+        50.9,
+        49.25,
+        46.45,
+        44.85,
+        47.65,
+        50.4,
+        47.65,
+        52.4
+      ]
+    },
+    {
+      "ticker": "6697.TWO",
+      "name": "東捷資訊",
+      "close": 66.1,
+      "volume": 2737,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 63.0,
+        "pullback_ratio": 25.4,
+        "stop_loss": 47.38
+      },
+      "reversal": null,
+      "chart_history": [
+        80.6,
+        88.6,
+        79.8,
+        71.9,
+        64.8,
+        59.0,
+        53.1,
+        57.4,
+        53.0,
+        47.7,
+        49.9,
+        54.0,
+        58.3,
+        60.1,
+        66.1
+      ]
+    },
+    {
+      "ticker": "7717.TWO",
+      "name": "萊德光電-KY",
+      "close": 700.0,
+      "volume": 4241,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 508.06,
+        "recent_trough": 416.0,
+        "stop_loss": 407.68
+      },
+      "chart_history": [
+        489.5,
+        485.0,
+        533.0,
+        570.0,
+        513.0,
+        462.0,
+        465.0,
+        511.0,
+        460.0,
+        506.0,
+        556.0,
+        611.0,
+        672.0,
+        688.0,
+        700.0
+      ]
+    },
+    {
+      "ticker": "8089.TWO",
+      "name": "康全電訊",
+      "close": 31.35,
+      "volume": 1323,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 31.25,
+        "pullback_ratio": 20.53,
+        "stop_loss": 27.24
+      },
+      "reversal": null,
+      "chart_history": [
+        36.6,
+        33.95,
+        32.65,
+        35.9,
+        35.9,
+        32.35,
+        29.15,
+        29.2,
+        28.4,
+        31.2,
+        28.1,
+        29.1,
+        30.65,
+        30.9,
+        31.35
+      ]
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 14:27:40 (CST)",
+  "updated_at": "2026-12-05 00:21:46 (CST)",
   "total_scanned": 18,
   "results": [
     {
       "ticker": "2413.TW",
       "name": "環科",
       "close": 60.4,
-      "volume": 17677,
+      "volume": 17641,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -39,7 +39,7 @@
       "ticker": "2480.TW",
       "name": "敦陽科",
       "close": 194.0,
-      "volume": 946,
+      "volume": 937,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -72,7 +72,7 @@
       "ticker": "2645.TW",
       "name": "長榮航太",
       "close": 164.0,
-      "volume": 292,
+      "volume": 280,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -105,7 +105,7 @@
       "ticker": "3060.TW",
       "name": "銘異",
       "close": 25.0,
-      "volume": 493,
+      "volume": 490,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -138,7 +138,7 @@
       "ticker": "3209.TW",
       "name": "全科",
       "close": 44.65,
-      "volume": 512,
+      "volume": 508,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -171,7 +171,7 @@
       "ticker": "4916.TW",
       "name": "事欣科",
       "close": 112.5,
-      "volume": 28437,
+      "volume": 28370,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -204,7 +204,7 @@
       "ticker": "4961.TW",
       "name": "天鈺",
       "close": 177.0,
-      "volume": 324,
+      "volume": 321,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -237,7 +237,7 @@
       "ticker": "5469.TW",
       "name": "瀚宇博",
       "close": 72.9,
-      "volume": 1240,
+      "volume": 1228,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -270,7 +270,7 @@
       "ticker": "6446.TW",
       "name": "藥華藥",
       "close": 1290.0,
-      "volume": 1693,
+      "volume": 1609,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -303,7 +303,7 @@
       "ticker": "6743.TW",
       "name": "安普新",
       "close": 32.1,
-      "volume": 254,
+      "volume": 251,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -336,7 +336,7 @@
       "ticker": "6919.TW",
       "name": "康霈*",
       "close": 69.0,
-      "volume": 4021,
+      "volume": 3993,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -369,7 +369,7 @@
       "ticker": "7799.TW",
       "name": "禾榮科",
       "close": 453.5,
-      "volume": 772,
+      "volume": 755,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -402,7 +402,7 @@
       "ticker": "3491.TWO",
       "name": "昇達科",
       "close": 1795.0,
-      "volume": 4202,
+      "volume": 3989,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -468,7 +468,7 @@
       "ticker": "6148.TWO",
       "name": "驊宏資",
       "close": 52.4,
-      "volume": 8204,
+      "volume": 8175,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -501,7 +501,7 @@
       "ticker": "6697.TWO",
       "name": "東捷資訊",
       "close": 66.1,
-      "volume": 2757,
+      "volume": 2737,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -534,7 +534,7 @@
       "ticker": "7717.TWO",
       "name": "萊德光電-KY",
       "close": 700.0,
-      "volume": 4331,
+      "volume": 4241,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -567,7 +567,7 @@
       "ticker": "8089.TWO",
       "name": "康全電訊",
       "close": 31.35,
-      "volume": 1328,
+      "volume": 1323,
       "strategies": [
         "PULLBACK_BUY"
       ],
