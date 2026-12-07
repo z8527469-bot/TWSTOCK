@@ -1,0 +1,205 @@
+{
+  "updated_at": "2026-12-08 04:59:51 (CST)",
+  "total_scanned": 6,
+  "results": [
+    {
+      "ticker": "1416.TW",
+      "name": "廣豐",
+      "close": 17.75,
+      "volume": 19773,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 16.46,
+        "pullback_ratio": 15.88,
+        "stop_loss": 13.69
+      },
+      "reversal": null,
+      "chart_history": [
+        19.45,
+        17.55,
+        16.15,
+        16.1,
+        14.6,
+        14.6,
+        14.7,
+        14.55,
+        14.45,
+        14.0,
+        14.55,
+        15.95,
+        14.7,
+        16.15,
+        17.75
+      ]
+    },
+    {
+      "ticker": "2548.TW",
+      "name": "華固",
+      "close": 98.1,
+      "volume": 3111,
+      "strategies": [
+        "VCP_BREAKOUT"
+      ],
+      "vcp": {
+        "pivot_point": 96.2,
+        "breakout_ratio": 1.98,
+        "volume_surge_ratio": 2.12,
+        "stop_loss": 92.35
+      },
+      "pullback": null,
+      "reversal": null,
+      "chart_history": [
+        95.3,
+        94.7,
+        93.8,
+        92.5,
+        88.4,
+        88.0,
+        93.0,
+        89.8,
+        93.3,
+        93.7,
+        94.5,
+        94.8,
+        95.1,
+        96.1,
+        98.1
+      ]
+    },
+    {
+      "ticker": "3209.TW",
+      "name": "全科",
+      "close": 45.75,
+      "volume": 2324,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 44.63,
+        "pullback_ratio": 10.64,
+        "stop_loss": 41.42
+      },
+      "reversal": null,
+      "chart_history": [
+        46.65,
+        45.85,
+        46.8,
+        44.35,
+        41.65,
+        42.0,
+        44.6,
+        41.0,
+        42.3,
+        41.65,
+        43.4,
+        44.7,
+        44.2,
+        44.65,
+        45.75
+      ]
+    },
+    {
+      "ticker": "6416.TW",
+      "name": "瑞祺電通",
+      "close": 134.0,
+      "volume": 4101,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 114.66,
+        "recent_trough": 99.1,
+        "stop_loss": 97.12
+      },
+      "chart_history": [
+        106.5,
+        112.5,
+        121.0,
+        114.5,
+        103.5,
+        101.5,
+        108.0,
+        104.0,
+        109.5,
+        104.5,
+        106.0,
+        116.5,
+        115.0,
+        122.0,
+        134.0
+      ]
+    },
+    {
+      "ticker": "6919.TW",
+      "name": "康霈*",
+      "close": 75.9,
+      "volume": 11407,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 67.52,
+        "pullback_ratio": 1.94,
+        "stop_loss": 59.49
+      },
+      "reversal": null,
+      "chart_history": [
+        68.2,
+        74.8,
+        72.0,
+        71.6,
+        64.5,
+        62.8,
+        66.1,
+        60.8,
+        59.3,
+        60.5,
+        63.5,
+        66.4,
+        64.6,
+        69.0,
+        75.9
+      ]
+    },
+    {
+      "ticker": "8089.TWO",
+      "name": "康全電訊",
+      "close": 33.0,
+      "volume": 4896,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 31.66,
+        "pullback_ratio": 16.35,
+        "stop_loss": 27.24
+      },
+      "reversal": null,
+      "chart_history": [
+        33.95,
+        32.65,
+        35.9,
+        35.9,
+        32.35,
+        29.15,
+        29.2,
+        28.4,
+        31.2,
+        28.1,
+        29.1,
+        30.65,
+        30.9,
+        31.35,
+        33.0
+      ]
+    }
+  ]
+}
