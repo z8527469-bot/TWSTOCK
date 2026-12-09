@@ -1,0 +1,138 @@
+{
+  "updated_at": "2026-12-09 22:08:26 (CST)",
+  "total_scanned": 4,
+  "results": [
+    {
+      "ticker": "2412.TW",
+      "name": "中華電",
+      "close": 167.0,
+      "volume": 12768,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 163.95,
+        "pullback_ratio": 2.34,
+        "stop_loss": 155.14
+      },
+      "reversal": null,
+      "chart_history": [
+        166.0,
+        162.5,
+        164.5,
+        164.5,
+        163.5,
+        166.5,
+        165.5,
+        165.0,
+        162.5,
+        161.0,
+        159.5,
+        161.0,
+        166.0,
+        164.5,
+        167.0
+      ]
+    },
+    {
+      "ticker": "5388.TW",
+      "name": "中磊",
+      "close": 69.3,
+      "volume": 1185,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 69.22,
+        "pullback_ratio": 8.21,
+        "stop_loss": 65.01
+      },
+      "reversal": null,
+      "chart_history": [
+        71.6,
+        67.4,
+        67.5,
+        71.4,
+        65.8,
+        68.2,
+        68.2,
+        70.0,
+        70.0,
+        68.5,
+        69.5,
+        68.9,
+        67.1,
+        68.7,
+        69.3
+      ]
+    },
+    {
+      "ticker": "5522.TW",
+      "name": "遠雄",
+      "close": 63.0,
+      "volume": 401,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 62.16,
+        "pullback_ratio": 2.78,
+        "stop_loss": 61.07
+      },
+      "reversal": null,
+      "chart_history": [
+        63.4,
+        62.9,
+        63.2,
+        63.6,
+        61.5,
+        61.8,
+        63.5,
+        63.8,
+        62.5,
+        63.5,
+        63.4,
+        63.3,
+        62.6,
+        62.6,
+        63.0
+      ]
+    },
+    {
+      "ticker": "3227.TWO",
+      "name": "原相",
+      "close": 190.5,
+      "volume": 665,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 183.82,
+        "pullback_ratio": 2.31,
+        "stop_loss": 179.76
+      },
+      "reversal": null,
+      "chart_history": [
+        178.5,
+        169.5,
+        177.0,
+        188.0,
+        178.0,
+        188.0,
+        186.5,
+        188.0,
+        189.5,
+        188.0,
+        192.0,
+        190.0,
+        184.5,
+        189.5,
+        190.5
+      ]
+    }
+  ]
+}
