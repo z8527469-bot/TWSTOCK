@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10 22:07:54 (CST)",
+  "updated_at": "2026-12-11 07:56:56 (CST)",
   "total_scanned": 10,
   "results": [
     {
       "ticker": "1229.TW",
       "name": "聯華",
       "close": 42.25,
-      "volume": 4035,
+      "volume": 3972,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -39,14 +39,14 @@
       "ticker": "3703.TW",
       "name": "欣陸",
       "close": 22.6,
-      "volume": 1731,
+      "volume": 1734,
       "strategies": [
         "VCP_BREAKOUT"
       ],
       "vcp": {
         "pivot_point": 22.15,
         "breakout_ratio": 2.03,
-        "volume_surge_ratio": 1.5,
+        "volume_surge_ratio": 1.51,
         "stop_loss": 21.26
       },
       "pullback": null,
@@ -73,7 +73,7 @@
       "ticker": "5388.TW",
       "name": "中磊",
       "close": 71.9,
-      "volume": 2551,
+      "volume": 2534,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -106,7 +106,7 @@
       "ticker": "5522.TW",
       "name": "遠雄",
       "close": 63.7,
-      "volume": 484,
+      "volume": 481,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -139,7 +139,7 @@
       "ticker": "6416.TW",
       "name": "瑞祺電通",
       "close": 130.0,
-      "volume": 3566,
+      "volume": 3548,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -172,7 +172,7 @@
       "ticker": "6719.TW",
       "name": "力智",
       "close": 170.0,
-      "volume": 234,
+      "volume": 224,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -205,7 +205,7 @@
       "ticker": "6743.TW",
       "name": "安普新",
       "close": 32.25,
-      "volume": 592,
+      "volume": 589,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -238,7 +238,7 @@
       "ticker": "7799.TW",
       "name": "禾榮科",
       "close": 504.0,
-      "volume": 1427,
+      "volume": 1367,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -271,7 +271,7 @@
       "ticker": "3227.TWO",
       "name": "原相",
       "close": 191.5,
-      "volume": 1059,
+      "volume": 1046,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -304,14 +304,14 @@
       "ticker": "4105.TWO",
       "name": "東洋",
       "close": 84.8,
-      "volume": 3214,
+      "volume": 3218,
       "strategies": [
         "VCP_BREAKOUT"
       ],
       "vcp": {
         "pivot_point": 82.0,
         "breakout_ratio": 3.41,
-        "volume_surge_ratio": 3.53,
+        "volume_surge_ratio": 3.54,
         "stop_loss": 78.72
       },
       "pullback": null,
