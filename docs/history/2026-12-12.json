@@ -1,0 +1,150 @@
+{
+  "updated_at": "2026-12-12 08:22:44 (CST)",
+  "total_scanned": 4,
+  "results": [
+    {
+      "ticker": "1210.TW",
+      "name": "大成",
+      "close": 52.7,
+      "volume": 2758,
+      "strategies": [
+        "VCP_BREAKOUT",
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": {
+        "pivot_point": 52.5,
+        "breakout_ratio": 0.38,
+        "volume_surge_ratio": 1.94,
+        "stop_loss": 50.4
+      },
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 51.34,
+        "recent_trough": 49.2,
+        "stop_loss": 48.22
+      },
+      "chart_history": [
+        49.5,
+        52.0,
+        51.9,
+        52.0,
+        51.2,
+        50.7,
+        51.4,
+        51.2,
+        52.0,
+        51.6,
+        51.1,
+        51.7,
+        51.7,
+        52.5,
+        52.7
+      ]
+    },
+    {
+      "ticker": "4155.TW",
+      "name": "訊映",
+      "close": 17.4,
+      "volume": 1458,
+      "strategies": [
+        "VCP_BREAKOUT"
+      ],
+      "vcp": {
+        "pivot_point": 16.85,
+        "breakout_ratio": 3.26,
+        "volume_surge_ratio": 1.6,
+        "stop_loss": 16.18
+      },
+      "pullback": null,
+      "reversal": null,
+      "chart_history": [
+        15.25,
+        16.3,
+        15.95,
+        16.15,
+        15.8,
+        16.0,
+        16.05,
+        16.0,
+        16.15,
+        16.0,
+        15.65,
+        15.9,
+        15.9,
+        16.75,
+        17.4
+      ]
+    },
+    {
+      "ticker": "6743.TW",
+      "name": "安普新",
+      "close": 35.3,
+      "volume": 3872,
+      "strategies": [
+        "PULLBACK_BUY",
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 32.24,
+        "pullback_ratio": 6.49,
+        "stop_loss": 27.92
+      },
+      "reversal": {
+        "ma60_level": 31.59,
+        "recent_trough": 28.35,
+        "stop_loss": 27.78
+      },
+      "chart_history": [
+        31.15,
+        34.25,
+        31.8,
+        32.15,
+        30.95,
+        30.1,
+        31.5,
+        31.8,
+        32.1,
+        32.0,
+        29.1,
+        29.45,
+        29.95,
+        32.25,
+        35.3
+      ]
+    },
+    {
+      "ticker": "7799.TW",
+      "name": "禾榮科",
+      "close": 512.0,
+      "volume": 2760,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 459.63,
+        "recent_trough": 382.0,
+        "stop_loss": 374.36
+      },
+      "chart_history": [
+        400.0,
+        438.5,
+        421.0,
+        432.0,
+        416.0,
+        429.0,
+        428.0,
+        417.5,
+        453.5,
+        445.5,
+        455.5,
+        477.0,
+        466.5,
+        504.0,
+        512.0
+      ]
+    }
+  ]
+}
