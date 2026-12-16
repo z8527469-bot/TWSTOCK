@@ -1,0 +1,270 @@
+{
+  "updated_at": "2026-12-16 10:54:42 (CST)",
+  "total_scanned": 8,
+  "results": [
+    {
+      "ticker": "2451.TW",
+      "name": "創見",
+      "close": 240.5,
+      "volume": 5932,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 231.97,
+        "pullback_ratio": 13.18,
+        "stop_loss": 206.85
+      },
+      "reversal": null,
+      "chart_history": [
+        237.0,
+        239.0,
+        247.0,
+        251.5,
+        238.5,
+        244.0,
+        241.5,
+        228.0,
+        224.5,
+        222.0,
+        231.5,
+        218.5,
+        218.5,
+        219.0,
+        240.5
+      ]
+    },
+    {
+      "ticker": "2548.TW",
+      "name": "華固",
+      "close": 99.7,
+      "volume": 2524,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 93.52,
+        "recent_trough": 91.4,
+        "stop_loss": 89.57
+      },
+      "chart_history": [
+        93.3,
+        93.7,
+        94.5,
+        94.8,
+        95.1,
+        96.1,
+        98.1,
+        97.7,
+        99.1,
+        100.0,
+        101.0,
+        99.2,
+        98.9,
+        98.6,
+        99.7
+      ]
+    },
+    {
+      "ticker": "3596.TW",
+      "name": "智易",
+      "close": 143.5,
+      "volume": 676,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 137.72,
+        "pullback_ratio": 3.04,
+        "stop_loss": 134.94
+      },
+      "reversal": null,
+      "chart_history": [
+        135.5,
+        137.0,
+        140.0,
+        142.0,
+        137.5,
+        138.0,
+        138.0,
+        134.5,
+        138.0,
+        138.0,
+        144.0,
+        141.0,
+        144.0,
+        141.5,
+        143.5
+      ]
+    },
+    {
+      "ticker": "3704.TW",
+      "name": "合勤控",
+      "close": 43.85,
+      "volume": 17402,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 38.22,
+        "recent_trough": 32.7,
+        "stop_loss": 32.05
+      },
+      "chart_history": [
+        33.45,
+        33.0,
+        34.9,
+        35.75,
+        34.7,
+        37.0,
+        39.0,
+        40.4,
+        40.5,
+        39.8,
+        41.85,
+        40.2,
+        43.2,
+        43.2,
+        43.85
+      ]
+    },
+    {
+      "ticker": "6416.TW",
+      "name": "瑞祺電通",
+      "close": 146.0,
+      "volume": 7193,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 116.95,
+        "recent_trough": 103.0,
+        "stop_loss": 100.94
+      },
+      "chart_history": [
+        109.5,
+        104.5,
+        106.0,
+        116.5,
+        115.0,
+        122.0,
+        134.0,
+        123.5,
+        125.5,
+        123.0,
+        130.0,
+        121.0,
+        133.0,
+        146.0,
+        146.0
+      ]
+    },
+    {
+      "ticker": "6221.TWO",
+      "name": "晉泰",
+      "close": 52.1,
+      "volume": 21518,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 36.45,
+        "recent_trough": 29.4,
+        "stop_loss": 28.81
+      },
+      "chart_history": [
+        31.0,
+        30.3,
+        33.3,
+        36.6,
+        38.8,
+        39.55,
+        39.5,
+        37.6,
+        37.65,
+        37.15,
+        37.7,
+        41.45,
+        45.55,
+        50.1,
+        52.1
+      ]
+    },
+    {
+      "ticker": "6752.TWO",
+      "name": "叡揚",
+      "close": 126.5,
+      "volume": 2176,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 95.22,
+        "recent_trough": 80.0,
+        "stop_loss": 78.4
+      },
+      "chart_history": [
+        81.1,
+        81.6,
+        84.2,
+        88.0,
+        88.1,
+        96.9,
+        102.5,
+        99.1,
+        99.8,
+        101.5,
+        108.5,
+        115.0,
+        126.5,
+        124.5,
+        126.5
+      ]
+    },
+    {
+      "ticker": "7714.TWO",
+      "name": "創泓科技",
+      "close": 221.5,
+      "volume": 2558,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 159.86,
+        "recent_trough": 128.5,
+        "stop_loss": 125.93
+      },
+      "chart_history": [
+        131.0,
+        129.0,
+        135.5,
+        143.0,
+        143.5,
+        157.5,
+        173.0,
+        174.0,
+        172.0,
+        189.0,
+        207.0,
+        192.0,
+        211.0,
+        219.0,
+        221.5
+      ]
+    }
+  ]
+}
