@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24 22:47:20 (CST)",
+  "updated_at": "2026-12-25 22:39:34 (CST)",
   "total_scanned": 19,
   "results": [
     {
       "ticker": "1229.TW",
       "name": "聯華",
       "close": 41.9,
-      "volume": 5270,
+      "volume": 5241,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -39,7 +39,7 @@
       "ticker": "2033.TW",
       "name": "佳大",
       "close": 71.0,
-      "volume": 422,
+      "volume": 418,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -72,7 +72,7 @@
       "ticker": "2049.TW",
       "name": "上銀",
       "close": 394.5,
-      "volume": 24396,
+      "volume": 24215,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -105,7 +105,7 @@
       "ticker": "2105.TW",
       "name": "正新",
       "close": 29.95,
-      "volume": 49534,
+      "volume": 49540,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -138,7 +138,7 @@
       "ticker": "2451.TW",
       "name": "創見",
       "close": 297.5,
-      "volume": 8981,
+      "volume": 8873,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -171,7 +171,7 @@
       "ticker": "2464.TW",
       "name": "盟立",
       "close": 188.5,
-      "volume": 43076,
+      "volume": 42799,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -204,7 +204,7 @@
       "ticker": "2504.TW",
       "name": "國產",
       "close": 33.5,
-      "volume": 1910,
+      "volume": 1895,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -237,7 +237,7 @@
       "ticker": "2855.TW",
       "name": "統一證",
       "close": 48.55,
-      "volume": 1360,
+      "volume": 1349,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -270,7 +270,7 @@
       "ticker": "3090.TW",
       "name": "日電貿",
       "close": 118.0,
-      "volume": 1557,
+      "volume": 1546,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -303,7 +303,7 @@
       "ticker": "3380.TW",
       "name": "明泰",
       "close": 31.0,
-      "volume": 4775,
+      "volume": 4749,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -336,7 +336,7 @@
       "ticker": "3715.TW",
       "name": "定穎投控",
       "close": 159.5,
-      "volume": 31489,
+      "volume": 31391,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -369,7 +369,7 @@
       "ticker": "4155.TW",
       "name": "訊映",
       "close": 19.7,
-      "volume": 1825,
+      "volume": 1804,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -402,7 +402,7 @@
       "ticker": "4540.TW",
       "name": "全球傳動",
       "close": 68.1,
-      "volume": 14788,
+      "volume": 14739,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -435,7 +435,7 @@
       "ticker": "6214.TW",
       "name": "精誠",
       "close": 235.5,
-      "volume": 7976,
+      "volume": 7884,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -468,7 +468,7 @@
       "ticker": "8374.TW",
       "name": "羅昇",
       "close": 68.3,
-      "volume": 1668,
+      "volume": 1659,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -501,7 +501,7 @@
       "ticker": "3221.TWO",
       "name": "台嘉碩",
       "close": 39.85,
-      "volume": 3418,
+      "volume": 3399,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -534,7 +534,7 @@
       "ticker": "3594.TWO",
       "name": "磐儀",
       "close": 50.0,
-      "volume": 3203,
+      "volume": 3194,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -567,7 +567,7 @@
       "ticker": "4147.TWO",
       "name": "中裕",
       "close": 73.0,
-      "volume": 4165,
+      "volume": 4169,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -600,7 +600,7 @@
       "ticker": "6465.TWO",
       "name": "威潤",
       "close": 40.65,
-      "volume": 300,
+      "volume": 302,
       "strategies": [
         "PULLBACK_BUY"
       ],

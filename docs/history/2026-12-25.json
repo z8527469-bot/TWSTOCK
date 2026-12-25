@@ -1,0 +1,633 @@
+{
+  "updated_at": "2026-12-25 22:39:34 (CST)",
+  "total_scanned": 19,
+  "results": [
+    {
+      "ticker": "1229.TW",
+      "name": "聯華",
+      "close": 41.9,
+      "volume": 5241,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 40.09,
+        "recent_trough": 39.85,
+        "stop_loss": 39.05
+      },
+      "chart_history": [
+        40.4,
+        40.7,
+        41.25,
+        41.45,
+        42.25,
+        41.05,
+        40.7,
+        40.9,
+        41.1,
+        40.9,
+        41.2,
+        41.65,
+        42.05,
+        41.95,
+        41.9
+      ]
+    },
+    {
+      "ticker": "2033.TW",
+      "name": "佳大",
+      "close": 71.0,
+      "volume": 418,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 68.57,
+        "pullback_ratio": 15.27,
+        "stop_loss": 65.8
+      },
+      "reversal": null,
+      "chart_history": [
+        66.5,
+        65.7,
+        71.8,
+        67.6,
+        69.5,
+        67.4,
+        70.5,
+        71.6,
+        69.3,
+        73.5,
+        69.1,
+        68.8,
+        67.6,
+        67.6,
+        71.0
+      ]
+    },
+    {
+      "ticker": "2049.TW",
+      "name": "上銀",
+      "close": 394.5,
+      "volume": 24215,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 311.24,
+        "recent_trough": 260.5,
+        "stop_loss": 255.29
+      },
+      "chart_history": [
+        309.0,
+        302.5,
+        311.5,
+        307.5,
+        319.0,
+        287.5,
+        284.0,
+        274.0,
+        291.5,
+        320.5,
+        348.0,
+        382.5,
+        411.0,
+        379.0,
+        394.5
+      ]
+    },
+    {
+      "ticker": "2105.TW",
+      "name": "正新",
+      "close": 29.95,
+      "volume": 49540,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 29.83,
+        "recent_trough": 27.4,
+        "stop_loss": 26.85
+      },
+      "chart_history": [
+        29.1,
+        28.75,
+        29.25,
+        29.0,
+        29.3,
+        28.85,
+        29.3,
+        28.65,
+        28.65,
+        28.4,
+        28.2,
+        28.1,
+        27.9,
+        27.7,
+        29.95
+      ]
+    },
+    {
+      "ticker": "2451.TW",
+      "name": "創見",
+      "close": 297.5,
+      "volume": 8873,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 256.15,
+        "recent_trough": 210.0,
+        "stop_loss": 205.8
+      },
+      "chart_history": [
+        241.5,
+        228.0,
+        224.5,
+        222.0,
+        231.5,
+        218.5,
+        218.5,
+        219.0,
+        240.5,
+        264.5,
+        260.5,
+        280.5,
+        287.5,
+        291.5,
+        297.5
+      ]
+    },
+    {
+      "ticker": "2464.TW",
+      "name": "盟立",
+      "close": 188.5,
+      "volume": 42799,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 166.32,
+        "recent_trough": 139.5,
+        "stop_loss": 136.71
+      },
+      "chart_history": [
+        179.0,
+        168.0,
+        168.5,
+        171.5,
+        184.5,
+        166.5,
+        155.5,
+        155.0,
+        164.5,
+        180.5,
+        198.5,
+        195.5,
+        191.0,
+        176.0,
+        188.5
+      ]
+    },
+    {
+      "ticker": "2504.TW",
+      "name": "國產",
+      "close": 33.5,
+      "volume": 1895,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 31.64,
+        "recent_trough": 30.9,
+        "stop_loss": 30.28
+      },
+      "chart_history": [
+        31.8,
+        31.4,
+        31.65,
+        31.65,
+        32.7,
+        31.8,
+        31.2,
+        31.55,
+        31.9,
+        32.4,
+        32.2,
+        32.5,
+        32.8,
+        33.0,
+        33.5
+      ]
+    },
+    {
+      "ticker": "2855.TW",
+      "name": "統一證",
+      "close": 48.55,
+      "volume": 1349,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 47.9,
+        "pullback_ratio": 7.52,
+        "stop_loss": 46.44
+      },
+      "reversal": null,
+      "chart_history": [
+        49.8,
+        48.65,
+        48.2,
+        48.0,
+        48.35,
+        46.6,
+        46.85,
+        47.35,
+        47.5,
+        48.45,
+        48.35,
+        48.85,
+        47.9,
+        47.25,
+        48.55
+      ]
+    },
+    {
+      "ticker": "3090.TW",
+      "name": "日電貿",
+      "close": 118.0,
+      "volume": 1546,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 114.95,
+        "pullback_ratio": 16.9,
+        "stop_loss": 110.81
+      },
+      "reversal": null,
+      "chart_history": [
+        118.5,
+        115.0,
+        118.0,
+        114.5,
+        117.5,
+        110.0,
+        104.5,
+        105.0,
+        109.5,
+        117.0,
+        115.0,
+        120.0,
+        119.0,
+        113.0,
+        118.0
+      ]
+    },
+    {
+      "ticker": "3380.TW",
+      "name": "明泰",
+      "close": 31.0,
+      "volume": 4749,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 29.28,
+        "recent_trough": 25.2,
+        "stop_loss": 24.7
+      },
+      "chart_history": [
+        27.95,
+        27.05,
+        28.2,
+        28.2,
+        29.5,
+        27.45,
+        27.2,
+        26.55,
+        27.25,
+        27.9,
+        27.75,
+        29.95,
+        30.55,
+        30.2,
+        31.0
+      ]
+    },
+    {
+      "ticker": "3715.TW",
+      "name": "定穎投控",
+      "close": 159.5,
+      "volume": 31391,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 155.47,
+        "pullback_ratio": 9.89,
+        "stop_loss": 137.41
+      },
+      "reversal": null,
+      "chart_history": [
+        160.0,
+        145.5,
+        144.5,
+        148.0,
+        162.5,
+        155.5,
+        148.5,
+        148.0,
+        159.5,
+        170.0,
+        160.5,
+        155.5,
+        149.5,
+        151.5,
+        159.5
+      ]
+    },
+    {
+      "ticker": "4155.TW",
+      "name": "訊映",
+      "close": 19.7,
+      "volume": 1804,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 16.64,
+        "recent_trough": 15.4,
+        "stop_loss": 15.09
+      },
+      "chart_history": [
+        16.0,
+        15.65,
+        15.9,
+        15.9,
+        16.75,
+        17.4,
+        17.3,
+        16.75,
+        17.7,
+        18.55,
+        18.8,
+        18.85,
+        19.05,
+        19.25,
+        19.7
+      ]
+    },
+    {
+      "ticker": "4540.TW",
+      "name": "全球傳動",
+      "close": 68.1,
+      "volume": 14739,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 54.83,
+        "recent_trough": 47.0,
+        "stop_loss": 46.06
+      },
+      "chart_history": [
+        54.5,
+        51.5,
+        53.3,
+        53.2,
+        57.2,
+        52.2,
+        50.1,
+        50.6,
+        52.2,
+        57.4,
+        63.1,
+        66.7,
+        67.3,
+        66.0,
+        68.1
+      ]
+    },
+    {
+      "ticker": "6214.TW",
+      "name": "精誠",
+      "close": 235.5,
+      "volume": 7884,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 189.41,
+        "recent_trough": 175.5,
+        "stop_loss": 171.99
+      },
+      "chart_history": [
+        188.5,
+        183.0,
+        181.0,
+        179.0,
+        181.0,
+        176.0,
+        189.0,
+        183.0,
+        183.0,
+        191.0,
+        192.0,
+        211.0,
+        214.0,
+        235.0,
+        235.5
+      ]
+    },
+    {
+      "ticker": "8374.TW",
+      "name": "羅昇",
+      "close": 68.3,
+      "volume": 1659,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 65.38,
+        "recent_trough": 55.9,
+        "stop_loss": 54.78
+      },
+      "chart_history": [
+        61.6,
+        58.5,
+        62.5,
+        61.3,
+        67.4,
+        61.8,
+        58.6,
+        62.1,
+        61.5,
+        67.6,
+        74.3,
+        71.0,
+        71.5,
+        66.9,
+        68.3
+      ]
+    },
+    {
+      "ticker": "3221.TWO",
+      "name": "台嘉碩",
+      "close": 39.85,
+      "volume": 3399,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 38.76,
+        "pullback_ratio": 8.6,
+        "stop_loss": 36.59
+      },
+      "reversal": null,
+      "chart_history": [
+        40.45,
+        37.75,
+        41.15,
+        39.0,
+        39.0,
+        35.95,
+        36.05,
+        35.5,
+        36.4,
+        39.25,
+        38.55,
+        40.4,
+        40.1,
+        37.3,
+        39.85
+      ]
+    },
+    {
+      "ticker": "3594.TWO",
+      "name": "磐儀",
+      "close": 50.0,
+      "volume": 3194,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 43.2,
+        "recent_trough": 37.25,
+        "stop_loss": 36.51
+      },
+      "chart_history": [
+        40.3,
+        38.6,
+        40.85,
+        39.7,
+        40.5,
+        41.9,
+        44.6,
+        43.3,
+        44.85,
+        49.3,
+        50.8,
+        51.2,
+        50.4,
+        49.0,
+        50.0
+      ]
+    },
+    {
+      "ticker": "4147.TWO",
+      "name": "中裕",
+      "close": 73.0,
+      "volume": 4169,
+      "strategies": [
+        "BOTTOM_REVERSAL"
+      ],
+      "vcp": null,
+      "pullback": null,
+      "reversal": {
+        "ma60_level": 59.19,
+        "recent_trough": 50.3,
+        "stop_loss": 49.29
+      },
+      "chart_history": [
+        56.5,
+        53.8,
+        58.0,
+        58.3,
+        59.3,
+        58.8,
+        59.0,
+        55.8,
+        54.8,
+        57.3,
+        58.0,
+        63.5,
+        69.8,
+        72.4,
+        73.0
+      ]
+    },
+    {
+      "ticker": "6465.TWO",
+      "name": "威潤",
+      "close": 40.65,
+      "volume": 302,
+      "strategies": [
+        "PULLBACK_BUY"
+      ],
+      "vcp": null,
+      "pullback": {
+        "support_ma20": 38.49,
+        "pullback_ratio": 6.66,
+        "stop_loss": 37.63
+      },
+      "reversal": null,
+      "chart_history": [
+        39.1,
+        37.0,
+        37.65,
+        39.6,
+        40.7,
+        38.9,
+        38.75,
+        37.7,
+        38.55,
+        38.85,
+        38.5,
+        39.5,
+        39.9,
+        39.5,
+        40.65
+      ]
+    }
+  ]
+}
