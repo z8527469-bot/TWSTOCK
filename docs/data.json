@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31 23:13:05 (CST)",
+  "updated_at": "2027-01-01 23:43:43 (CST)",
   "total_scanned": 50,
   "results": [
     {
       "ticker": "1319.TW",
       "name": "東陽",
       "close": 79.7,
-      "volume": 3688,
+      "volume": 3653,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -39,7 +39,7 @@
       "ticker": "1476.TW",
       "name": "儒鴻",
       "close": 388.0,
-      "volume": 2678,
+      "volume": 2663,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -72,7 +72,7 @@
       "ticker": "1536.TW",
       "name": "和大",
       "close": 51.3,
-      "volume": 22206,
+      "volume": 22096,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -105,7 +105,7 @@
       "ticker": "1590.TW",
       "name": "亞德客-KY",
       "close": 1030.0,
-      "volume": 321,
+      "volume": 310,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -138,7 +138,7 @@
       "ticker": "1597.TW",
       "name": "直得",
       "close": 141.5,
-      "volume": 8304,
+      "volume": 8202,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -171,7 +171,7 @@
       "ticker": "1609.TW",
       "name": "大亞",
       "close": 29.5,
-      "volume": 8382,
+      "volume": 8328,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -204,7 +204,7 @@
       "ticker": "2328.TW",
       "name": "廣宇",
       "close": 44.4,
-      "volume": 2145,
+      "volume": 2137,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -237,7 +237,7 @@
       "ticker": "2352.TW",
       "name": "佳世達",
       "close": 27.85,
-      "volume": 7925,
+      "volume": 7899,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -270,7 +270,7 @@
       "ticker": "2354.TW",
       "name": "鴻準",
       "close": 47.85,
-      "volume": 1392,
+      "volume": 1386,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -303,7 +303,7 @@
       "ticker": "2359.TW",
       "name": "所羅門",
       "close": 124.5,
-      "volume": 25470,
+      "volume": 25329,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -336,7 +336,7 @@
       "ticker": "2405.TW",
       "name": "輔信",
       "close": 15.65,
-      "volume": 9809,
+      "volume": 9793,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -369,7 +369,7 @@
       "ticker": "2451.TW",
       "name": "創見",
       "close": 309.0,
-      "volume": 12854,
+      "volume": 12699,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -402,7 +402,7 @@
       "ticker": "2474.TW",
       "name": "可成",
       "close": 206.5,
-      "volume": 4956,
+      "volume": 4920,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -435,7 +435,7 @@
       "ticker": "2495.TW",
       "name": "普安",
       "close": 32.6,
-      "volume": 2840,
+      "volume": 2826,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -468,7 +468,7 @@
       "ticker": "2504.TW",
       "name": "國產",
       "close": 34.0,
-      "volume": 1794,
+      "volume": 1787,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -501,7 +501,7 @@
       "ticker": "2540.TW",
       "name": "愛山林",
       "close": 50.0,
-      "volume": 1237,
+      "volume": 1230,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -534,7 +534,7 @@
       "ticker": "2603.TW",
       "name": "長榮",
       "close": 271.0,
-      "volume": 23531,
+      "volume": 23395,
       "strategies": [
         "VCP_BREAKOUT",
         "BOTTOM_REVERSAL"
@@ -542,7 +542,7 @@
       "vcp": {
         "pivot_point": 270.5,
         "breakout_ratio": 0.18,
-        "volume_surge_ratio": 2.54,
+        "volume_surge_ratio": 2.53,
         "stop_loss": 259.68
       },
       "pullback": null,
@@ -573,7 +573,7 @@
       "ticker": "2630.TW",
       "name": "亞航",
       "close": 34.3,
-      "volume": 4074,
+      "volume": 4051,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -606,7 +606,7 @@
       "ticker": "2634.TW",
       "name": "漢翔",
       "close": 60.9,
-      "volume": 24862,
+      "volume": 24709,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -639,7 +639,7 @@
       "ticker": "2645.TW",
       "name": "長榮航太",
       "close": 175.0,
-      "volume": 1747,
+      "volume": 1709,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -672,7 +672,7 @@
       "ticker": "3023.TW",
       "name": "信邦",
       "close": 307.5,
-      "volume": 3693,
+      "volume": 3671,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -705,7 +705,7 @@
       "ticker": "3035.TW",
       "name": "智原",
       "close": 190.5,
-      "volume": 2687,
+      "volume": 2649,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -738,7 +738,7 @@
       "ticker": "3059.TW",
       "name": "華晶科",
       "close": 38.75,
-      "volume": 2164,
+      "volume": 2151,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -771,7 +771,7 @@
       "ticker": "3380.TW",
       "name": "明泰",
       "close": 32.0,
-      "volume": 6616,
+      "volume": 6604,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -804,7 +804,7 @@
       "ticker": "3715.TW",
       "name": "定穎投控",
       "close": 163.5,
-      "volume": 20757,
+      "volume": 20600,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -837,7 +837,7 @@
       "ticker": "4562.TW",
       "name": "穎漢",
       "close": 29.9,
-      "volume": 2177,
+      "volume": 2170,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -870,7 +870,7 @@
       "ticker": "4566.TW",
       "name": "時碩工業",
       "close": 76.4,
-      "volume": 3451,
+      "volume": 3416,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -903,7 +903,7 @@
       "ticker": "6215.TW",
       "name": "和椿",
       "close": 91.3,
-      "volume": 5965,
+      "volume": 5954,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -936,7 +936,7 @@
       "ticker": "6414.TW",
       "name": "樺漢",
       "close": 395.0,
-      "volume": 3555,
+      "volume": 3461,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -969,7 +969,7 @@
       "ticker": "6541.TW",
       "name": "泰福-KY",
       "close": 40.95,
-      "volume": 5989,
+      "volume": 5914,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1002,7 +1002,7 @@
       "ticker": "6902.TW",
       "name": "GOGOLOOK",
       "close": 194.5,
-      "volume": 4470,
+      "volume": 4427,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1035,7 +1035,7 @@
       "ticker": "6919.TW",
       "name": "康霈*",
       "close": 79.4,
-      "volume": 3093,
+      "volume": 3061,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1068,7 +1068,7 @@
       "ticker": "6957.TW",
       "name": "裕慶-KY",
       "close": 484.5,
-      "volume": 271,
+      "volume": 259,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1101,7 +1101,7 @@
       "ticker": "8374.TW",
       "name": "羅昇",
       "close": 81.8,
-      "volume": 9478,
+      "volume": 9438,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1134,7 +1134,7 @@
       "ticker": "9933.TW",
       "name": "中鼎",
       "close": 59.5,
-      "volume": 6812,
+      "volume": 6794,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1167,7 +1167,7 @@
       "ticker": "3088.TWO",
       "name": "艾訊",
       "close": 122.0,
-      "volume": 2213,
+      "volume": 2191,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1200,7 +1200,7 @@
       "ticker": "3207.TWO",
       "name": "耀勝",
       "close": 33.45,
-      "volume": 265,
+      "volume": 264,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1233,7 +1233,7 @@
       "ticker": "3479.TWO",
       "name": "安勤",
       "close": 113.5,
-      "volume": 715,
+      "volume": 703,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1266,7 +1266,7 @@
       "ticker": "4147.TWO",
       "name": "中裕",
       "close": 60.1,
-      "volume": 6683,
+      "volume": 6652,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1299,7 +1299,7 @@
       "ticker": "4162.TWO",
       "name": "智擎",
       "close": 58.0,
-      "volume": 748,
+      "volume": 742,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1332,7 +1332,7 @@
       "ticker": "4510.TWO",
       "name": "高鋒",
       "close": 43.05,
-      "volume": 7480,
+      "volume": 7460,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1365,7 +1365,7 @@
       "ticker": "4541.TWO",
       "name": "晟田",
       "close": 59.9,
-      "volume": 4466,
+      "volume": 4437,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1398,7 +1398,7 @@
       "ticker": "4909.TWO",
       "name": "新復興",
       "close": 34.0,
-      "volume": 577,
+      "volume": 572,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1431,7 +1431,7 @@
       "ticker": "4953.TWO",
       "name": "緯致",
       "close": 135.5,
-      "volume": 6404,
+      "volume": 6366,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1464,7 +1464,7 @@
       "ticker": "6186.TWO",
       "name": "新潤",
       "close": 30.7,
-      "volume": 127,
+      "volume": 126,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1497,7 +1497,7 @@
       "ticker": "6588.TWO",
       "name": "東典光電",
       "close": 105.5,
-      "volume": 8600,
+      "volume": 8560,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1530,7 +1530,7 @@
       "ticker": "6609.TWO",
       "name": "瀧澤科",
       "close": 43.85,
-      "volume": 1840,
+      "volume": 1835,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1563,7 +1563,7 @@
       "ticker": "6829.TWO",
       "name": "千附精密",
       "close": 182.0,
-      "volume": 1021,
+      "volume": 1001,
       "strategies": [
         "PULLBACK_BUY"
       ],
@@ -1596,7 +1596,7 @@
       "ticker": "8299.TWO",
       "name": "群聯",
       "close": 1845.0,
-      "volume": 8243,
+      "volume": 7802,
       "strategies": [
         "BOTTOM_REVERSAL"
       ],
@@ -1629,7 +1629,7 @@
       "ticker": "8383.TWO",
       "name": "千附",
       "close": 61.8,
-      "volume": 843,
+      "volume": 837,
       "strategies": [
         "PULLBACK_BUY"
       ],
